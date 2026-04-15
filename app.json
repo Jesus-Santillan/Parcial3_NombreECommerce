@@ -1,0 +1,38 @@
+{
+  "expo": {
+    "name": "tecno_comp",
+    "slug": "tecno_comp",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/img/log_tqe.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/img/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/img/android-icon-foreground.png",
+        "backgroundImage": "./assets/img/android-icon-background.png",
+        "monochromeImage": "./assets/img/android-icon-monochrome.png"
+      },
+      "package": "com.jesus2373.tecno_comp"
+    },
+    "web": {
+      "favicon": "./assets/img/log_tqe.png"
+    },
+    "plugins": [
+      "expo-font"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "5726d32f-f7d1-40ca-8021-432ee7daa74a"
+      }
+    }
+  }
+}
